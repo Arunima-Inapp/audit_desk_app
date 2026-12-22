@@ -1,0 +1,246 @@
+{
+  "schema": "iris-source-v1",
+  "source": "TDD-001",
+  "sha256": "2fd7491e95a1b3c0833d9b26c00df4d6c312157fd15345b6195335ee19c0cccf",
+  "sections": [
+    {
+      "id": "1",
+      "title": "1. Purpose",
+      "requirements": []
+    },
+    {
+      "id": "2",
+      "title": "2. Architecture overview",
+      "requirements": [
+        {
+          "id": "TDD-001-R001",
+          "kind": "setup",
+          "text": "The application is a single-page web front end talking to a REST API over HTTP on the internal network; the API owns all data stored in one PostgreSQL database, with no other service and no message broker.",
+          "quote": "The application is a single-page web front end that talks to a REST API over HTTP on the internal network. The API owns all data, stored in one PostgreSQL database. There is no other service and no message broker."
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "3. Repository",
+      "requirements": [
+        {
+          "id": "TDD-001-R002",
+          "kind": "setup",
+          "text": "One git repository, audit_desk_app, with backend/ holding the REST API, database migrations and the API's tests, and frontend/ holding the single-page application and its tests; the README explains how to install, run and test both parts locally.",
+          "quote": "The application lives in one git repository, `audit_desk_app`, with two top-level folders"
+        }
+      ]
+    },
+    {
+      "id": "4.1",
+      "title": "4.1 Back end",
+      "requirements": [
+        {
+          "id": "TDD-001-R003",
+          "kind": "setup",
+          "text": "Back end: Python 3.12 with FastAPI, SQLAlchemy 2 for data access, Alembic for schema migrations, Pydantic models for request and response validation, pytest run against a real PostgreSQL database not mocks, and dependency management with uv.",
+          "quote": "- Python 3.12 with FastAPI."
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "4.2 Front end",
+      "requirements": [
+        {
+          "id": "TDD-001-R004",
+          "kind": "setup",
+          "text": "Front end: React 18 with TypeScript built with Vite, React Router for navigation, plain CSS modules with no component library, Vitest and React Testing Library for tests, and dependency management with npm.",
+          "quote": "- React 18 with TypeScript, built with Vite."
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "4.3 Database",
+      "requirements": [
+        {
+          "id": "TDD-001-R005",
+          "kind": "setup",
+          "text": "Database: PostgreSQL 16; every schema change is an Alembic migration in backend/ and there are no manual changes to the database.",
+          "quote": "- PostgreSQL 16."
+        },
+        {
+          "id": "TDD-001-R006",
+          "kind": "constraint",
+          "text": "Timestamps are stored in UTC (timestamptz) and shown to users in the office time zone, Asia/Kolkata.",
+          "quote": "- Timestamps are stored in UTC (`timestamptz`) and shown to users in the office time zone, Asia/Kolkata."
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "5. Data model",
+      "requirements": [
+        {
+          "id": "TDD-001-R007",
+          "kind": "functional",
+          "text": "Host entity with fields id, full name, department, work email (unique), phone extension, active flag, and created and updated times.",
+          "quote": "| Host | id, full name, department, work email (unique), phone extension, active flag, created and updated times |"
+        },
+        {
+          "id": "TDD-001-R008",
+          "kind": "functional",
+          "text": "Visit entity with fields id, visitor full name, company, mobile number, purpose, host id, badge number, check-in time, check-out time and late check-out flag.",
+          "quote": "| Visit | id, visitor full name, company, mobile number, purpose, host id, badge number, check-in time, check-out time, late check-out flag |"
+        },
+        {
+          "id": "TDD-001-R009",
+          "kind": "constraint",
+          "text": "A visit always refers to one host; hosts are deactivated, never deleted, so that every visit keeps its host.",
+          "quote": "A visit always refers to one host. Hosts are deactivated, never deleted, so that every visit keeps its host."
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "6. API conventions",
+      "requirements": [
+        {
+          "id": "TDD-001-R010",
+          "kind": "setup",
+          "text": "All endpoints are under /api/v1 and exchange JSON.",
+          "quote": "- All endpoints are under `/api/v1` and exchange JSON."
+        },
+        {
+          "id": "TDD-001-R011",
+          "kind": "setup",
+          "text": "Lists support limit and offset and return an items-plus-total shape.",
+          "quote": "Lists support `limit` and `offset` and return `{ \"items\": [...], \"total\": n }`."
+        },
+        {
+          "id": "TDD-001-R012",
+          "kind": "setup",
+          "text": "Errors use one shape with an error code and message, with HTTP 400 for validation, 404 for unknown records and 409 for conflicts.",
+          "quote": "Errors use one shape: `{ \"error\": { \"code\": \"...\", \"message\": \"...\" } }`, with HTTP 400 for validation, 404 for unknown records and 409 for conflicts."
+        },
+        {
+          "id": "TDD-001-R013",
+          "kind": "setup",
+          "text": "The API publishes its OpenAPI description at /api/v1/openapi.json and the front end's API types are generated from it.",
+          "quote": "The API publishes its OpenAPI description at `/api/v1/openapi.json`; the front end's API types are generated from it."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "7. Security baseline",
+      "requirements": [
+        {
+          "id": "TDD-001-R014",
+          "kind": "non-functional",
+          "text": "The API accepts requests only from the front end's origin, with CORS restricted by configuration.",
+          "quote": "- The API accepts requests only from the front end's origin (CORS restricted by configuration)."
+        },
+        {
+          "id": "TDD-001-R015",
+          "kind": "non-functional",
+          "text": "All input is validated by the API, whatever the front end has checked.",
+          "quote": "- All input is validated by the API, whatever the front end has checked."
+        },
+        {
+          "id": "TDD-001-R016",
+          "kind": "non-functional",
+          "text": "Secrets such as the database password come from environment variables, never from the repository.",
+          "quote": "- Secrets (the database password) come from environment variables, never from the repository."
+        },
+        {
+          "id": "TDD-001-R017",
+          "kind": "non-functional",
+          "text": "Mobile numbers are masked in logs and error messages.",
+          "quote": "- Mobile numbers are masked in logs and error messages."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "8. Logging and health",
+      "requirements": [
+        {
+          "id": "TDD-001-R018",
+          "kind": "setup",
+          "text": "The API writes structured JSON logs to standard output, one line per request, with method, path, status and duration.",
+          "quote": "- The API writes structured JSON logs to standard output, one line per request, with method, path, status and duration."
+        },
+        {
+          "id": "TDD-001-R019",
+          "kind": "setup",
+          "text": "The API exposes GET /api/v1/health, which reports whether the database can be reached.",
+          "quote": "- The API exposes `GET /api/v1/health`, which reports whether the database can be reached."
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "9. Environments",
+      "requirements": [
+        {
+          "id": "TDD-001-R020",
+          "kind": "setup",
+          "text": "Local environment: docker compose up in backend/ starts PostgreSQL 16 and the API; npm run dev in frontend/ starts the front end pointed at the local API through a VITE_API_BASE_URL setting.",
+          "quote": "- **Local:** `docker compose up` in `backend/` starts PostgreSQL 16 and the API; `npm run dev` in `frontend/` starts the front end and points it at the local API through a `VITE_API_BASE_URL` setting."
+        },
+        {
+          "id": "TDD-001-R021",
+          "kind": "setup",
+          "text": "Develop environment: the same Docker Compose setup on a shared internal server, used for review and QA.",
+          "quote": "- **Develop:** the same Docker Compose setup on a shared internal server, used for review and QA."
+        },
+        {
+          "id": "TDD-001-R022",
+          "kind": "assumption",
+          "text": "A continuous integration pipeline is provided by the platform team for all internal tools and is not part of this project.",
+          "quote": "- A continuous integration pipeline is provided by the platform team for all internal tools and is not part of this project."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "10. Testing",
+      "requirements": [
+        {
+          "id": "TDD-001-R023",
+          "kind": "non-functional",
+          "text": "Every API endpoint has tests covering its success path and its validation errors.",
+          "quote": "- Every API endpoint has tests covering its success path and its validation errors."
+        },
+        {
+          "id": "TDD-001-R024",
+          "kind": "non-functional",
+          "text": "Every screen has at least one component test of its main path.",
+          "quote": "- Every screen has at least one component test of its main path."
+        },
+        {
+          "id": "TDD-001-R025",
+          "kind": "constraint",
+          "text": "uv run pytest and npm test must pass before any change is merged.",
+          "quote": "- `uv run pytest` and `npm test` must pass before any change is merged."
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "11. Performance",
+      "requirements": [
+        {
+          "id": "TDD-001-R026",
+          "kind": "non-functional",
+          "text": "List endpoints answer in under 300 ms with 40,000 visits in the database, with database indexes added for the filters the screens use.",
+          "quote": "- List endpoints must answer in under 300 ms with 40,000 visits in the database; add database indexes for the filters the screens use."
+        },
+        {
+          "id": "TDD-001-R027",
+          "kind": "non-functional",
+          "text": "The front end's initial load is under 500 KB of JavaScript, gzipped.",
+          "quote": "- The front end's initial load must be under 500 KB of JavaScript, gzipped."
+        }
+      ]
+    }
+  ]
+}

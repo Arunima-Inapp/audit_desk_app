@@ -1,0 +1,434 @@
+{
+  "schema": 1,
+  "plan_version": 1,
+  "based_on_version": null,
+  "mode": "new",
+  "created_at": "2026-12-22T05:34:12Z",
+  "sources": [
+    {
+      "id": "BRD-001",
+      "type": "BRD",
+      "title": "Front Desk Visitor Log — Business Requirements",
+      "version": "1.0",
+      "sha256": "4b232434d04363ad8199f28216fce3a1dca8047a7716ed1e7de6664e0b7cf4f3",
+      "path": "docs/sources/BRD-001-front-desk-visitor-log-business-requirements"
+    },
+    {
+      "id": "TDD-001",
+      "type": "TDD",
+      "title": "Front Desk Visitor Log — Technical Design",
+      "version": "1.0",
+      "sha256": "2fd7491e95a1b3c0833d9b26c00df4d6c312157fd15345b6195335ee19c0cccf",
+      "path": "docs/sources/TDD-001-front-desk-visitor-log-technical-design",
+      "part_of": "BRD-001"
+    }
+  ],
+  "requirements": [
+    {
+      "source": "BRD-001",
+      "section": "4.1"
+    },
+    {
+      "source": "BRD-001",
+      "section": "4.2"
+    },
+    {
+      "source": "BRD-001",
+      "section": "4.3"
+    },
+    {
+      "source": "BRD-001",
+      "section": "4.4"
+    },
+    {
+      "source": "BRD-001",
+      "section": "4.5"
+    },
+    {
+      "source": "BRD-001",
+      "section": "4.6"
+    },
+    {
+      "source": "BRD-001",
+      "section": "4.7"
+    },
+    {
+      "source": "BRD-001",
+      "section": "4.8"
+    },
+    {
+      "source": "BRD-001",
+      "section": "4.9"
+    },
+    {
+      "source": "BRD-001",
+      "section": "4.10"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.1"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.2"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.3"
+    },
+    {
+      "source": "BRD-001",
+      "section": "5.4"
+    },
+    {
+      "source": "BRD-001",
+      "section": "6.2"
+    },
+    {
+      "source": "BRD-001",
+      "section": "7"
+    },
+    {
+      "source": "TDD-001",
+      "section": "2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "3"
+    },
+    {
+      "source": "TDD-001",
+      "section": "4.1"
+    },
+    {
+      "source": "TDD-001",
+      "section": "4.2"
+    },
+    {
+      "source": "TDD-001",
+      "section": "4.3"
+    },
+    {
+      "source": "TDD-001",
+      "section": "5"
+    },
+    {
+      "source": "TDD-001",
+      "section": "6"
+    },
+    {
+      "source": "TDD-001",
+      "section": "7"
+    },
+    {
+      "source": "TDD-001",
+      "section": "8"
+    },
+    {
+      "source": "TDD-001",
+      "section": "9"
+    },
+    {
+      "source": "TDD-001",
+      "section": "10"
+    },
+    {
+      "source": "TDD-001",
+      "section": "11"
+    }
+  ],
+  "features": [
+    {
+      "id": "F-001",
+      "title": "Project scaffold, database and API baseline",
+      "summary": "The two-part application exists and runs: a FastAPI REST API with its PostgreSQL 16 database and a React front end, in one repository, runnable locally with Docker Compose and deployable to the shared develop server, with the API conventions, security baseline, logging, health endpoint and test harnesses every later feature builds on.",
+      "wave": 1,
+      "priority": "must",
+      "kind": "setup",
+      "depends_on": [],
+      "provides": [
+        "audit_desk_app repository scaffold with backend/ and frontend/",
+        "running FastAPI API under /api/v1 with JSON conventions, pagination, error shape and OpenAPI description",
+        "GET /api/v1/health endpoint and structured JSON request logging",
+        "PostgreSQL 16 via Docker Compose (local and develop) with Alembic migration baseline",
+        "React 18 + TypeScript + Vite front-end scaffold with React Router, CSS modules, Vitest and React Testing Library",
+        "front-end API types generated from the OpenAPI description",
+        "test commands uv run pytest (against real PostgreSQL) and npm test"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "5.4"
+        },
+        {
+          "source": "BRD-001",
+          "section": "6.2"
+        },
+        {
+          "source": "BRD-001",
+          "section": "7"
+        },
+        {
+          "source": "TDD-001",
+          "section": "2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "4.1"
+        },
+        {
+          "source": "TDD-001",
+          "section": "4.2"
+        },
+        {
+          "source": "TDD-001",
+          "section": "4.3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "6"
+        },
+        {
+          "source": "TDD-001",
+          "section": "7"
+        },
+        {
+          "source": "TDD-001",
+          "section": "8"
+        },
+        {
+          "source": "TDD-001",
+          "section": "9"
+        },
+        {
+          "source": "TDD-001",
+          "section": "10"
+        },
+        {
+          "source": "TDD-001",
+          "section": "11"
+        }
+      ],
+      "frd": "docs/planning/features/F-001-project-scaffold-database-api-baseline/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "L",
+        "risk": "Standard",
+        "ui": false,
+        "reuse": false,
+        "signals": [
+          "32 requirements (9 BRD, 23 TDD)",
+          "1 migration tree (Alembic baseline)",
+          "5 contracts/endpoints (/api/v1 JSON conventions, pagination, error shape, OpenAPI, health)",
+          "2 environments (local Docker Compose, develop server)",
+          "security and availability NFRs with their own tests",
+          "2 assumptions (IT hosting, platform CI)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 14.63,
+          "m": 19.5,
+          "p": 39,
+          "e": 21.94
+        },
+        "days": 1
+      },
+      "frd_sha256": "771cad359f3544d0be224447541f508be0e7fca8eeae8f6511c23f7063f2d5cf"
+    },
+    {
+      "id": "F-002",
+      "title": "Host list management",
+      "summary": "The facilities administrator maintains the list of hosts: they add, edit, deactivate and search hosts, and a deactivated host is no longer offered at check-in while their past visits keep their name.",
+      "wave": 2,
+      "priority": "must",
+      "depends_on": [
+        "F-001"
+      ],
+      "provides": [
+        "hosts table (Alembic migration)",
+        "host API: add, edit, deactivate, list with name/department search and deactivated toggle",
+        "active-hosts lookup the check-in feature uses"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "4.1"
+        },
+        {
+          "source": "BRD-001",
+          "section": "4.2"
+        },
+        {
+          "source": "BRD-001",
+          "section": "4.3"
+        },
+        {
+          "source": "TDD-001",
+          "section": "5"
+        }
+      ],
+      "frd": "docs/planning/features/F-002-host-list-management/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "M",
+        "risk": "Standard",
+        "ui": true,
+        "reuse": false,
+        "signals": [
+          "6 requirements",
+          "1 entity (Host) created",
+          "1 migration (hosts table)",
+          "4 endpoints (add, edit, deactivate, list with search)",
+          "1 screen (host management)",
+          "1 assumption (initial ~150 hosts entered by hand)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 8.25,
+          "m": 11,
+          "p": 22,
+          "e": 12.38
+        },
+        "days": 1
+      },
+      "frd_sha256": "fde71d62851ab2b8207fa95e3d444dfccea89f2397243f914ac4421024db35cf"
+    },
+    {
+      "id": "F-003",
+      "title": "Visitor check-in, in-building list and check-out",
+      "summary": "The receptionist checks visitors in and out: a check-in records the visitor's details and issues a badge number unique for the day, the main screen shows everyone currently inside longest-staying first with the total count, and visitors who never checked out are seen separately and can be checked out late.",
+      "wave": 3,
+      "priority": "must",
+      "depends_on": [
+        "F-001",
+        "F-002"
+      ],
+      "provides": [
+        "visits table (Alembic migration)",
+        "check-in API issuing daily badge numbers V-001 onward",
+        "in-building list API (longest-staying first, with total)",
+        "check-out and late check-out API",
+        "reception screens: check-in form (keyboard-only), in-building main list with check-out, never-checked-out view"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "4.4"
+        },
+        {
+          "source": "BRD-001",
+          "section": "4.5"
+        },
+        {
+          "source": "BRD-001",
+          "section": "4.6"
+        },
+        {
+          "source": "BRD-001",
+          "section": "4.7"
+        },
+        {
+          "source": "BRD-001",
+          "section": "4.8"
+        },
+        {
+          "source": "BRD-001",
+          "section": "5.1"
+        },
+        {
+          "source": "BRD-001",
+          "section": "5.2"
+        },
+        {
+          "source": "BRD-001",
+          "section": "5.3"
+        }
+      ],
+      "frd": "docs/planning/features/F-003-visitor-check-in-building-list/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "L",
+        "risk": "High",
+        "ui": true,
+        "reuse": false,
+        "signals": [
+          "9 requirements",
+          "1 entity (Visit) created",
+          "1 migration (visits table)",
+          "4 endpoints (check-in with daily badge sequence, in-building list, check-out, late check-out)",
+          "3 screens (check-in form, main list, never-checked-out view)",
+          "performance NFR with its own test (check-in under 30 s, screens under 1 s)",
+          "concurrent shared daily badge sequence",
+          "depends on F-002 (active-hosts lookup)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 15.75,
+          "m": 21,
+          "p": 63,
+          "e": 27.13
+        },
+        "days": 2
+      },
+      "frd_sha256": "bebcab0b528ccf1ac2159f1be70414cf652f67a9c092fc9f9f7605cf1bc5dc24"
+    },
+    {
+      "id": "F-004",
+      "title": "Visit history and audit export",
+      "summary": "The facilities administrator reviews past visits filtered by date range, host, purpose of visit or visitor name, seeing check-in time, check-out time and duration for each, and downloads the filtered list as a CSV file that opens correctly in Microsoft Excel.",
+      "wave": 4,
+      "priority": "must",
+      "depends_on": [
+        "F-003"
+      ],
+      "provides": [
+        "history list API with date-range, host, purpose and visitor-name filters",
+        "CSV export endpoint honouring the applied filters",
+        "history screen with filters and export"
+      ],
+      "requirements": [
+        {
+          "source": "BRD-001",
+          "section": "4.9"
+        },
+        {
+          "source": "BRD-001",
+          "section": "4.10"
+        }
+      ],
+      "frd": "docs/planning/features/F-004-visit-history-audit-export/frd.md",
+      "added_in": 1,
+      "estimate": {
+        "method": "iris-hours-v1",
+        "size": "S",
+        "risk": "Standard",
+        "ui": true,
+        "reuse": false,
+        "signals": [
+          "3 requirements",
+          "2 endpoints (filtered history, CSV export)",
+          "1 screen (history with filters and export)",
+          "performance NFR with its own test (under 300 ms with 40,000 visits, indexes)",
+          "depends on F-003 (visits data)"
+        ],
+        "adjustments": [],
+        "hours": {
+          "o": 3.56,
+          "m": 4.75,
+          "p": 9.5,
+          "e": 5.34
+        },
+        "days": 1
+      },
+      "frd_sha256": "fbf8400696fe9e2e6a7fedd1f94597a7db262d02c5afd9279125e97a28a7f6a5"
+    }
+  ],
+  "existing": []
+}

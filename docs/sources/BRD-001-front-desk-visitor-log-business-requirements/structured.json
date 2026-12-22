@@ -1,0 +1,266 @@
+{
+  "schema": "iris-source-v1",
+  "source": "BRD-001",
+  "sha256": "4b232434d04363ad8199f28216fce3a1dca8047a7716ed1e7de6664e0b7cf4f3",
+  "sections": [
+    {
+      "id": "1",
+      "title": "1. Background",
+      "requirements": []
+    },
+    {
+      "id": "2",
+      "title": "2. Objectives",
+      "requirements": []
+    },
+    {
+      "id": "3",
+      "title": "3. Users",
+      "requirements": []
+    },
+    {
+      "id": "4.1",
+      "title": "4.1 Maintain the list of hosts",
+      "requirements": [
+        {
+          "id": "BRD-001-R001",
+          "kind": "functional",
+          "text": "The facilities administrator can add an employee as a host with full name, department, work email and desk phone extension.",
+          "quote": "The facilities administrator shall be able to add an employee as a host, with the employee's full name, department, work email and desk phone extension."
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "title": "4.2 Keep the host list current",
+      "requirements": [
+        {
+          "id": "BRD-001-R002",
+          "kind": "functional",
+          "text": "The facilities administrator can edit a host's details and deactivate a host; a deactivated host is no longer offered at check-in but their past visits remain in the history under their name.",
+          "quote": "The facilities administrator shall be able to edit a host's details and deactivate a host who has left the company or moved office. A deactivated host shall no longer be offered at check-in, but their past visits shall remain in the history under their name."
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "title": "4.3 Find hosts quickly",
+      "requirements": [
+        {
+          "id": "BRD-001-R003",
+          "kind": "functional",
+          "text": "The facilities administrator can see all hosts in a list, search it by name or department, and choose whether deactivated hosts are shown.",
+          "quote": "The facilities administrator shall be able to see all hosts in a list, search it by name or department, and choose whether deactivated hosts are shown."
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "title": "4.4 Check a visitor in",
+      "requirements": [
+        {
+          "id": "BRD-001-R004",
+          "kind": "functional",
+          "text": "The receptionist can check a visitor in recording full name, optional company, mobile number, purpose of visit (Interview, Meeting, Delivery, Maintenance or Other) and the host, chosen from active hosts by typing part of their name; the check-in time is recorded automatically.",
+          "quote": "The receptionist shall be able to check a visitor in by recording the visitor's full name, company (optional), mobile number, purpose of visit (Interview, Meeting, Delivery, Maintenance or Other) and the host they are visiting. The host is chosen from the active hosts by typing part of their name. The check-in time is recorded automatically."
+        }
+      ]
+    },
+    {
+      "id": "4.5",
+      "title": "4.5 Visitor badge number",
+      "requirements": [
+        {
+          "id": "BRD-001-R005",
+          "kind": "functional",
+          "text": "Each check-in gets a badge number unique for that day, in the form V-001 onward, restarting each day, shown clearly on screen after check-in so the receptionist can write it on the paper badge.",
+          "quote": "Each check-in shall be given a badge number that is unique for that day, in the form `V-` followed by a three-digit sequence starting at `V-001` each day. The badge number shall be shown clearly on screen after check-in so the receptionist can write it on the paper badge."
+        }
+      ]
+    },
+    {
+      "id": "4.6",
+      "title": "4.6 See who is in the building",
+      "requirements": [
+        {
+          "id": "BRD-001-R006",
+          "kind": "functional",
+          "text": "The receptionist sees on the main screen every visitor currently checked in with badge number, visitor name, company, host and time inside, ordered longest-staying first, with the total number of visitors inside.",
+          "quote": "The receptionist shall see, on the main screen, every visitor currently checked in, with badge number, visitor name, company, host and how long they have been inside. The list shall be ordered with the longest-staying visitor first, and shall show the total number of visitors inside."
+        }
+      ]
+    },
+    {
+      "id": "4.7",
+      "title": "4.7 Check a visitor out",
+      "requirements": [
+        {
+          "id": "BRD-001-R007",
+          "kind": "functional",
+          "text": "The receptionist can check a visitor out from the list of visitors in the building with one confirmation; the check-out time is recorded automatically and the visitor leaves the list.",
+          "quote": "The receptionist shall be able to check a visitor out from the list of visitors in the building, with one confirmation. The check-out time is recorded automatically, and the visitor leaves the list."
+        }
+      ]
+    },
+    {
+      "id": "4.8",
+      "title": "4.8 Visitors who never checked out",
+      "requirements": [
+        {
+          "id": "BRD-001-R008",
+          "kind": "functional",
+          "text": "The receptionist can see visitors still checked in at the end of the day separately, check them out, and their record shows the check-out was recorded late.",
+          "quote": "Visitors still checked in at the end of the day are often people who left without returning their badge. The receptionist shall be able to see these separately and check them out, and their record shall show that the check-out was recorded late."
+        }
+      ]
+    },
+    {
+      "id": "4.9",
+      "title": "4.9 Visit history",
+      "requirements": [
+        {
+          "id": "BRD-001-R009",
+          "kind": "functional",
+          "text": "The facilities administrator can see past visits filtered by date range, host, purpose of visit or visitor name, with check-in time, check-out time and duration for each.",
+          "quote": "The facilities administrator shall be able to see past visits, filtered by a date range, host, purpose of visit or visitor name, with check-in time, check-out time and duration for each."
+        }
+      ]
+    },
+    {
+      "id": "4.10",
+      "title": "4.10 Audit export",
+      "requirements": [
+        {
+          "id": "BRD-001-R010",
+          "kind": "functional",
+          "text": "The facilities administrator can download the filtered history as a CSV file that opens correctly in Microsoft Excel.",
+          "quote": "The facilities administrator shall be able to download the visits shown in the history, with the filters applied, as a CSV file that opens correctly in Microsoft Excel."
+        }
+      ]
+    },
+    {
+      "id": "5.1",
+      "title": "5.1 Speed of check-in",
+      "requirements": [
+        {
+          "id": "BRD-001-R011",
+          "kind": "non-functional",
+          "text": "A check-in takes under 30 seconds for a receptionist who knows the details, and every screen responds in under one second with up to about 40,000 visits of history.",
+          "quote": "A receptionist who knows the visitor's details shall be able to complete a check-in in under 30 seconds. Each screen shall respond in under one second with up to two years of visit history (about 40,000 visits)."
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "title": "5.2 Ease of use",
+      "requirements": [
+        {
+          "id": "BRD-001-R012",
+          "kind": "non-functional",
+          "text": "The application is usable by a receptionist after a five-minute walkthrough, on a 1366×768 or larger screen, with the keyboard alone for the check-in form.",
+          "quote": "The application shall be usable by a receptionist after a five-minute walkthrough, on a 1366×768 or larger screen, with the keyboard alone for the check-in form."
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "title": "5.3 Data protection",
+      "requirements": [
+        {
+          "id": "BRD-001-R013",
+          "kind": "non-functional",
+          "text": "Visitor mobile numbers are personal data: visible on screen only to the facilities administrator and the receptionist, and never in application logs.",
+          "quote": "Visitor mobile numbers are personal data. They shall be visible on screen only to the facilities administrator and the receptionist, and shall not appear in application logs."
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "title": "5.4 Availability",
+      "requirements": [
+        {
+          "id": "BRD-001-R014",
+          "kind": "non-functional",
+          "text": "The application is available during office hours, 08:00 to 20:00 on working days; short maintenance outside those hours is acceptable.",
+          "quote": "The application is needed during office hours, 08:00 to 20:00 on working days. Short maintenance outside those hours is acceptable."
+        }
+      ]
+    },
+    {
+      "id": "6.1",
+      "title": "6.1 In scope",
+      "requirements": []
+    },
+    {
+      "id": "6.2",
+      "title": "6.2 Out of scope for this phase",
+      "requirements": [
+        {
+          "id": "BRD-001-R015",
+          "kind": "constraint",
+          "text": "Signing in to the application is out of scope for this phase; the reception PC is on the internal office network and is locked when unattended.",
+          "quote": "Signing in to the application. The reception PC is on the internal office network and is locked when unattended."
+        },
+        {
+          "id": "BRD-001-R016",
+          "kind": "constraint",
+          "text": "Notifying hosts by email, SMS or chat is out of scope for this phase.",
+          "quote": "Notifying hosts by email, SMS or chat."
+        },
+        {
+          "id": "BRD-001-R017",
+          "kind": "constraint",
+          "text": "Pre-registration of visitors by hosts is out of scope for this phase.",
+          "quote": "Pre-registration of visitors by hosts."
+        },
+        {
+          "id": "BRD-001-R018",
+          "kind": "constraint",
+          "text": "Badge or label printing is out of scope for this phase.",
+          "quote": "Badge or label printing."
+        },
+        {
+          "id": "BRD-001-R019",
+          "kind": "constraint",
+          "text": "Other office locations are out of scope for this phase.",
+          "quote": "Other office locations."
+        },
+        {
+          "id": "BRD-001-R020",
+          "kind": "constraint",
+          "text": "A mobile app is out of scope for this phase.",
+          "quote": "A mobile app."
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "7. Assumptions and constraints",
+      "requirements": [
+        {
+          "id": "BRD-001-R021",
+          "kind": "assumption",
+          "text": "The facilities team will enter the initial list of about 150 hosts by hand.",
+          "quote": "The facilities team will enter the initial list of about 150 hosts by hand."
+        },
+        {
+          "id": "BRD-001-R022",
+          "kind": "assumption",
+          "text": "The IT department will provide hosting on the internal network.",
+          "quote": "The IT department will provide hosting on the internal network."
+        },
+        {
+          "id": "BRD-001-R023",
+          "kind": "constraint",
+          "text": "The application must follow the company's technical standards described in the accompanying technical design document.",
+          "quote": "The application must follow the company's technical standards, described in the accompanying technical design document."
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "8. Success measures",
+      "requirements": []
+    }
+  ]
+}
