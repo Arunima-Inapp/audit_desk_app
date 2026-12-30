@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "feature": "F-003",
+  "frd_sha256": "bebcab0b528ccf1ac2159f1be70414cf652f67a9c092fc9f9f7605cf1bc5dc24",
+  "measures": {
+    "scenario": {
+      "low": 6,
+      "likely": 6,
+      "high": 6,
+      "implied": true,
+      "sections": [
+        "Acceptance criteria"
+      ]
+    },
+    "screen": {
+      "low": 3,
+      "likely": 3,
+      "high": 3,
+      "implied": true,
+      "sections": [
+        "Acceptance criteria",
+        "Requirements covered"
+      ]
+    },
+    "accessibility": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Applicable NFRs"
+      ]
+    },
+    "api": {
+      "low": 4,
+      "likely": 4,
+      "high": 4,
+      "implied": true,
+      "sections": [
+        "Provides"
+      ]
+    },
+    "assumption": {
+      "low": 3,
+      "likely": 3,
+      "high": 3,
+      "implied": false,
+      "sections": [
+        "Depends on",
+        "Requirements covered"
+      ]
+    },
+    "business_rule": {
+      "low": 5,
+      "likely": 5,
+      "high": 5,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "entity": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "feature": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Why these belong together"
+      ]
+    },
+    "form": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "gap": {
+      "low": 4,
+      "likely": 4,
+      "high": 4,
+      "implied": false,
+      "sections": [
+        "Applicable NFRs",
+        "Requirements covered"
+      ]
+    },
+    "migration": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "nfr": {
+      "low": 2,
+      "likely": 2,
+      "high": 2,
+      "implied": false,
+      "sections": [
+        "Applicable NFRs"
+      ]
+    },
+    "role": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "security_control": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Applicable NFRs"
+      ]
+    },
+    "validation_rule": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "workflow": {
+      "low": 2,
+      "likely": 2,
+      "high": 2,
+      "implied": false,
+      "sections": [
+        "Acceptance criteria",
+        "Requirements covered"
+      ]
+    },
+    "workflow_state": {
+      "low": 3,
+      "likely": 3,
+      "high": 3,
+      "implied": false,
+      "sections": [
+        "Acceptance criteria",
+        "Requirements covered"
+      ]
+    }
+  },
+  "flags": [
+    {
+      "key": "sensitive_data",
+      "section": "Applicable NFRs",
+      "note": "Mobile numbers are personal data"
+    },
+    {
+      "key": "performance_critical",
+      "section": "Applicable NFRs",
+      "note": "Check-in under 30s, screens under 1s at ~40K visits"
+    }
+  ]
+}

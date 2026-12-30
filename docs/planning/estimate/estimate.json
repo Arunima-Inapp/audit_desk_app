@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "estimate_id": "E-20261230-711067",
+  "features": {
+    "F-001": {
+      "estimate": {
+        "method": "iris-brd-v1",
+        "estimate_id": "E-20261230-711067",
+        "elapsed_hours": {
+          "o": 1.5,
+          "m": 9.4,
+          "p": 27.3
+        },
+        "human_hours": {
+          "o": 11.5,
+          "m": 15.2,
+          "p": 23.3
+        },
+        "days": 4
+      },
+      "frd_sha256": "771cad359f3544d0be224447541f508be0e7fca8eeae8f6511c23f7063f2d5cf"
+    },
+    "F-002": {
+      "estimate": {
+        "method": "iris-brd-v1",
+        "estimate_id": "E-20261230-711067",
+        "elapsed_hours": {
+          "o": 1.1,
+          "m": 6.5,
+          "p": 18.9
+        },
+        "human_hours": {
+          "o": 8.5,
+          "m": 11.5,
+          "p": 17.6
+        },
+        "days": 3
+      },
+      "frd_sha256": "fde71d62851ab2b8207fa95e3d444dfccea89f2397243f914ac4421024db35cf"
+    },
+    "F-003": {
+      "estimate": {
+        "method": "iris-brd-v1",
+        "estimate_id": "E-20261230-711067",
+        "elapsed_hours": {
+          "o": 1.6,
+          "m": 9.6,
+          "p": 27.8
+        },
+        "human_hours": {
+          "o": 12.4,
+          "m": 16.4,
+          "p": 24.9
+        },
+        "days": 4
+      },
+      "frd_sha256": "bebcab0b528ccf1ac2159f1be70414cf652f67a9c092fc9f9f7605cf1bc5dc24"
+    },
+    "F-004": {
+      "estimate": {
+        "method": "iris-brd-v1",
+        "estimate_id": "E-20261230-711067",
+        "elapsed_hours": {
+          "o": 1,
+          "m": 6.4,
+          "p": 18.7
+        },
+        "human_hours": {
+          "o": 8,
+          "m": 11,
+          "p": 17
+        },
+        "days": 3
+      },
+      "frd_sha256": "fbf8400696fe9e2e6a7fedd1f94597a7db262d02c5afd9279125e97a28a7f6a5"
+    }
+  }
+}

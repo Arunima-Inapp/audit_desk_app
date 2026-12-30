@@ -1,4 +1,4 @@
-# Feature Plan: Front Desk Visitor Log
+| 4 | F-004 | Visit history and audit export | feature | F-003 | 3 | day 14 || 3 | F-003 | Visitor check-in, in-building list and check-out | feature | F-001, F-002 | 4 | day 11 || 2 | F-002 | Host list management | feature | F-001 | 3 | day 7 || 1 | F-001 | Project scaffold, database and API baseline | setup | — | 4 | day 4 |# Feature Plan: Front Desk Visitor Log
 
 Business requirement: **Front Desk Visitor Log** (main source BRD-001; TDD-001 belongs to the same business requirement).
 
@@ -25,7 +25,7 @@ All days are **IRIS run time only and exclude approvals and working hours**; eac
 | 3 | F-003 | Visitor check-in, in-building list and check-out | feature | F-001, F-002 | 2 | day 4 |
 | 4 | F-004 | Visit history and audit export | feature | F-003 | 1 | day 5 |
 
-Earliest-done days follow each feature's dependency chain: F-003 starts after F-002 ends (day 3) and runs into day 4; F-004 follows it and finishes on day 5.
+Earliest-done days follow each feature's dependency chain: F-002 starts after F-001 ends (day 5) and runs into day 7; F-003 starts after F-002 ends (day 8) and runs into day 11; F-004 follows it and finishes on day 14.
 
 ## Dependencies
 

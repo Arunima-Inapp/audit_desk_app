@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "estimate_id": "E-20261230-711067",
+  "created_at": "2026-12-30T06:11:17Z",
+  "plan": {
+    "mode": "repo_local",
+    "sha256": "a3c991a36c0fc2e78cc40d9d84406071052b38454dcfc59fb1ecc1e15d060d28",
+    "plan_version": 1,
+    "title": "Front Desk Visitor Log — Business Requirements",
+    "sources": [
+      {
+        "id": "BRD-001",
+        "title": "Front Desk Visitor Log — Business Requirements",
+        "version": "1.0"
+      }
+    ],
+    "linked": true
+  },
+  "features": [
+    {
+      "id": "F-001",
+      "title": "Project scaffold, database and API baseline",
+      "kind": "setup",
+      "wave": 1,
+      "depends_on": [],
+      "frd": "docs/planning/features/F-001-project-scaffold-database-api-baseline/frd.md",
+      "frd_sha256": "771cad359f3544d0be224447541f508be0e7fca8eeae8f6511c23f7063f2d5cf",
+      "changed_since_planning": false
+    },
+    {
+      "id": "F-002",
+      "title": "Host list management",
+      "kind": "feature",
+      "wave": 2,
+      "depends_on": [
+        "F-001"
+      ],
+      "frd": "docs/planning/features/F-002-host-list-management/frd.md",
+      "frd_sha256": "fde71d62851ab2b8207fa95e3d444dfccea89f2397243f914ac4421024db35cf",
+      "changed_since_planning": false
+    },
+    {
+      "id": "F-003",
+      "title": "Visitor check-in, in-building list and check-out",
+      "kind": "feature",
+      "wave": 3,
+      "depends_on": [
+        "F-001",
+        "F-002"
+      ],
+      "frd": "docs/planning/features/F-003-visitor-check-in-building-list/frd.md",
+      "frd_sha256": "bebcab0b528ccf1ac2159f1be70414cf652f67a9c092fc9f9f7605cf1bc5dc24",
+      "changed_since_planning": false
+    },
+    {
+      "id": "F-004",
+      "title": "Visit history and audit export",
+      "kind": "feature",
+      "wave": 4,
+      "depends_on": [
+        "F-003"
+      ],
+      "frd": "docs/planning/features/F-004-visit-history-audit-export/frd.md",
+      "frd_sha256": "fbf8400696fe9e2e6a7fedd1f94597a7db262d02c5afd9279125e97a28a7f6a5",
+      "changed_since_planning": false
+    }
+  ]
+}

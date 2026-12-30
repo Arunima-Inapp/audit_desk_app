@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "feature": "F-002",
+  "frd_sha256": "fde71d62851ab2b8207fa95e3d444dfccea89f2397243f914ac4421024db35cf",
+  "measures": {
+    "feature": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "F-002: Host list management"
+      ]
+    },
+    "role": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "F-002: Host list management"
+      ]
+    },
+    "business_rule": {
+      "low": 2,
+      "likely": 2,
+      "high": 2,
+      "implied": false,
+      "sections": [
+        "Requirements covered",
+        "Acceptance criteria"
+      ]
+    },
+    "scenario": {
+      "low": 3,
+      "likely": 5,
+      "high": 7,
+      "implied": true,
+      "sections": [
+        "F-002: Host list management",
+        "Acceptance criteria"
+      ]
+    },
+    "screen": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "F-002: Host list management"
+      ]
+    },
+    "form": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "entity": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "api": {
+      "low": 4,
+      "likely": 4,
+      "high": 4,
+      "implied": false,
+      "sections": [
+        "Requirements covered",
+        "Provides"
+      ]
+    },
+    "migration": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "search": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "nfr": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Applicable NFRs"
+      ]
+    },
+    "gap": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Acceptance criteria"
+      ]
+    },
+    "assumption": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Out of scope"
+      ]
+    }
+  },
+  "flags": []
+}

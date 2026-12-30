@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "feature": "F-004",
+  "frd_sha256": "fbf8400696fe9e2e6a7fedd1f94597a7db262d02c5afd9279125e97a28a7f6a5",
+  "measures": {
+    "feature": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "F-004: Visit history and audit export"
+      ]
+    },
+    "role": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "F-004: Visit history and audit export"
+      ]
+    },
+    "business_rule": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Acceptance criteria"
+      ]
+    },
+    "scenario": {
+      "low": 2,
+      "likely": 3,
+      "high": 5,
+      "implied": true,
+      "sections": [
+        "F-004: Visit history and audit export",
+        "Acceptance criteria"
+      ]
+    },
+    "screen": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Provides"
+      ]
+    },
+    "api": {
+      "low": 2,
+      "likely": 2,
+      "high": 2,
+      "implied": false,
+      "sections": [
+        "Provides"
+      ]
+    },
+    "search": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Acceptance criteria"
+      ]
+    },
+    "migration": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Acceptance criteria",
+        "Applicable NFRs"
+      ]
+    },
+    "import_export": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "F-004: Visit history and audit export",
+        "Acceptance criteria"
+      ]
+    },
+    "nfr": {
+      "low": 3,
+      "likely": 3,
+      "high": 3,
+      "implied": false,
+      "sections": [
+        "Applicable NFRs"
+      ]
+    }
+  },
+  "flags": [
+    {
+      "key": "performance_critical",
+      "section": "Acceptance criteria",
+      "note": "300 ms response target with 40,000 visits and database indexes"
+    },
+    {
+      "key": "sensitive_data",
+      "section": "F-004: Visit history and audit export",
+      "note": "visitor names and visit data are personal information"
+    }
+  ]
+}

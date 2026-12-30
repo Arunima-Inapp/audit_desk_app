@@ -1,0 +1,131 @@
+{
+  "schema": 1,
+  "feature": "F-001",
+  "frd_sha256": "771cad359f3544d0be224447541f508be0e7fca8eeae8f6511c23f7063f2d5cf",
+  "measures": {
+    "feature": {
+      "low": 2,
+      "likely": 2,
+      "high": 2,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "scaffold": {
+      "low": 2,
+      "likely": 2,
+      "high": 2,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "datastore": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "api": {
+      "low": 2,
+      "likely": 2,
+      "high": 2,
+      "implied": true,
+      "sections": [
+        "Acceptance criteria"
+      ]
+    },
+    "migration": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": true,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "environment": {
+      "low": 2,
+      "likely": 2,
+      "high": 2,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "security_control": {
+      "low": 4,
+      "likely": 4,
+      "high": 4,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "nfr": {
+      "low": 3,
+      "likely": 3,
+      "high": 3,
+      "implied": false,
+      "sections": [
+        "Applicable NFRs"
+      ]
+    },
+    "observability": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "scenario": {
+      "low": 4,
+      "likely": 6,
+      "high": 10,
+      "implied": true,
+      "sections": [
+        "Acceptance criteria"
+      ]
+    },
+    "screen": {
+      "low": 1,
+      "likely": 1,
+      "high": 3,
+      "implied": true,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "gap": {
+      "low": 1,
+      "likely": 1,
+      "high": 1,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    },
+    "assumption": {
+      "low": 2,
+      "likely": 2,
+      "high": 2,
+      "implied": false,
+      "sections": [
+        "Requirements covered"
+      ]
+    }
+  },
+  "flags": [
+    {
+      "key": "sensitive_data",
+      "section": "Requirements covered",
+      "note": "Mobile numbers masked in logs and error messages"
+    }
+  ]
+}

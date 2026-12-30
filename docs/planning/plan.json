@@ -216,27 +216,19 @@
       "frd": "docs/planning/features/F-001-project-scaffold-database-api-baseline/frd.md",
       "added_in": 1,
       "estimate": {
-        "method": "iris-hours-v1",
-        "size": "L",
-        "risk": "Standard",
-        "ui": false,
-        "reuse": false,
-        "signals": [
-          "32 requirements (9 BRD, 23 TDD)",
-          "1 migration tree (Alembic baseline)",
-          "5 contracts/endpoints (/api/v1 JSON conventions, pagination, error shape, OpenAPI, health)",
-          "2 environments (local Docker Compose, develop server)",
-          "security and availability NFRs with their own tests",
-          "2 assumptions (IT hosting, platform CI)"
-        ],
-        "adjustments": [],
-        "hours": {
-          "o": 14.63,
-          "m": 19.5,
-          "p": 39,
-          "e": 21.94
+        "method": "iris-brd-v1",
+        "estimate_id": "E-20261230-711067",
+        "elapsed_hours": {
+          "o": 1.5,
+          "m": 9.4,
+          "p": 27.3
         },
-        "days": 1
+        "human_hours": {
+          "o": 11.5,
+          "m": 15.2,
+          "p": 23.3
+        },
+        "days": 4
       },
       "frd_sha256": "771cad359f3544d0be224447541f508be0e7fca8eeae8f6511c23f7063f2d5cf"
     },
@@ -275,27 +267,19 @@
       "frd": "docs/planning/features/F-002-host-list-management/frd.md",
       "added_in": 1,
       "estimate": {
-        "method": "iris-hours-v1",
-        "size": "M",
-        "risk": "Standard",
-        "ui": true,
-        "reuse": false,
-        "signals": [
-          "6 requirements",
-          "1 entity (Host) created",
-          "1 migration (hosts table)",
-          "4 endpoints (add, edit, deactivate, list with search)",
-          "1 screen (host management)",
-          "1 assumption (initial ~150 hosts entered by hand)"
-        ],
-        "adjustments": [],
-        "hours": {
-          "o": 8.25,
-          "m": 11,
-          "p": 22,
-          "e": 12.38
+        "method": "iris-brd-v1",
+        "estimate_id": "E-20261230-711067",
+        "elapsed_hours": {
+          "o": 1.1,
+          "m": 6.5,
+          "p": 18.9
         },
-        "days": 1
+        "human_hours": {
+          "o": 8.5,
+          "m": 11.5,
+          "p": 17.6
+        },
+        "days": 3
       },
       "frd_sha256": "fde71d62851ab2b8207fa95e3d444dfccea89f2397243f914ac4421024db35cf"
     },
@@ -353,29 +337,19 @@
       "frd": "docs/planning/features/F-003-visitor-check-in-building-list/frd.md",
       "added_in": 1,
       "estimate": {
-        "method": "iris-hours-v1",
-        "size": "L",
-        "risk": "High",
-        "ui": true,
-        "reuse": false,
-        "signals": [
-          "9 requirements",
-          "1 entity (Visit) created",
-          "1 migration (visits table)",
-          "4 endpoints (check-in with daily badge sequence, in-building list, check-out, late check-out)",
-          "3 screens (check-in form, main list, never-checked-out view)",
-          "performance NFR with its own test (check-in under 30 s, screens under 1 s)",
-          "concurrent shared daily badge sequence",
-          "depends on F-002 (active-hosts lookup)"
-        ],
-        "adjustments": [],
-        "hours": {
-          "o": 15.75,
-          "m": 21,
-          "p": 63,
-          "e": 27.13
+        "method": "iris-brd-v1",
+        "estimate_id": "E-20261230-711067",
+        "elapsed_hours": {
+          "o": 1.6,
+          "m": 9.6,
+          "p": 27.8
         },
-        "days": 2
+        "human_hours": {
+          "o": 12.4,
+          "m": 16.4,
+          "p": 24.9
+        },
+        "days": 4
       },
       "frd_sha256": "bebcab0b528ccf1ac2159f1be70414cf652f67a9c092fc9f9f7605cf1bc5dc24"
     },
@@ -406,26 +380,19 @@
       "frd": "docs/planning/features/F-004-visit-history-audit-export/frd.md",
       "added_in": 1,
       "estimate": {
-        "method": "iris-hours-v1",
-        "size": "S",
-        "risk": "Standard",
-        "ui": true,
-        "reuse": false,
-        "signals": [
-          "3 requirements",
-          "2 endpoints (filtered history, CSV export)",
-          "1 screen (history with filters and export)",
-          "performance NFR with its own test (under 300 ms with 40,000 visits, indexes)",
-          "depends on F-003 (visits data)"
-        ],
-        "adjustments": [],
-        "hours": {
-          "o": 3.56,
-          "m": 4.75,
-          "p": 9.5,
-          "e": 5.34
+        "method": "iris-brd-v1",
+        "estimate_id": "E-20261230-711067",
+        "elapsed_hours": {
+          "o": 1,
+          "m": 6.4,
+          "p": 18.7
         },
-        "days": 1
+        "human_hours": {
+          "o": 8,
+          "m": 11,
+          "p": 17
+        },
+        "days": 3
       },
       "frd_sha256": "fbf8400696fe9e2e6a7fedd1f94597a7db262d02c5afd9279125e97a28a7f6a5"
     }
